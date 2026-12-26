@@ -17,7 +17,7 @@
 
   <url>
     <loc>https://atticgreek.com/blog/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -88,6 +88,13 @@
   <url>
     <loc>https://atticgreek.com/blog/bias-of-priene-most-people-are-bad/</loc>
     <lastmod>2026-11-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://atticgreek.com/blog/six-good-wishes-ancient-greek-mosaic/</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
